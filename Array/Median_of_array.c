@@ -1,5 +1,9 @@
-#include <stdio.h>
+// Given 2 sorted arrays a[] and b[], each of size n, the task is to find the median of the array
+// obtained after merging a[] and b[].
+// Input: a[] = [1, 12, 15, 26, 38], b[] = [2, 13, 17, 30, 45]
+// Output: 16
 
+#include <stdio.h>
 void main()
 {
     int n1, n2;
