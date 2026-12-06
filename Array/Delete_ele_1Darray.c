@@ -14,13 +14,13 @@ void main()
         scanf("%d", &arr[i]);
     }
 
-    for (int i = 0; i < n - 1; i++)
+    for (int i = 0; i < n; i++)
     {
         printf("%d  ", arr[i]);
     }
 
     int ele;
-    printf("Enter element that you want to delete : ");
+    printf("\nEnter element that you want to delete : ");
     scanf("%d", &ele);
 
     int flag = 0;
@@ -44,7 +44,7 @@ void main()
     {
         for (int i = 0; i < n; i++)
         {
-            printf(arr[i] + "  ");
+            printf("%d  ", arr[i]);
         }
     }
 }
