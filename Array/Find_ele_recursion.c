@@ -2,7 +2,7 @@
 
 int isInArray(int a[], int m)
 {
-    int ele, flag = -1, j;
+    int ele, flag = 0, j;
     printf("\nEnter element that you want to find : ");
     scanf("%d", &ele);
 
@@ -10,13 +10,13 @@ int isInArray(int a[], int m)
     {
         if (ele == a[j])
         {
-            flag++;
+            flag = 1;
             break;
         }
     }
 
-    if (flag == -1)
-        return 0;
+    if (flag == 0)
+        return -1;
     else
         return j;
 }
@@ -42,7 +42,7 @@ void main()
 
     int ind = isInArray(arr, n);
 
-    if (ind == 0)
+    if (ind == -1)
         printf("Element not found!");
     else
         printf("Found that element at %d index.", ind);
