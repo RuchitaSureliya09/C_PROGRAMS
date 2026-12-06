@@ -6,30 +6,34 @@
 
 #include <stdio.h>
 
-void main(){
-        printf("Enter any number : ");
-        int n = sc.nextInt();
+void main()
+{
+    int n;
+    printf("Enter any number : ");
+    scanf("%d",&n);
+    
+    int sqr = n * n;
+    int temp = n;
+    int count = 0, i = 1;
 
-        int sqr = n * n;
-        int temp = n;
-        int count = 0, i = 1;
+    while (temp != 0)
+    {
+        count++;
+        temp /= 10;
+    }
 
-        while (temp != 0) {
-            count++;
-            temp /= 10;
-        }
+    int rem = 0;
+    while (i >= count)
+    {
+        rem = sqr % 10;
+        sqr /= 10;
+        i++;
+    }
 
-        int rem=0;
-        while (i >= count) {
-            rem=sqr%10;
-            sqr/=10;
-            i++;
-        }
+    int sum = rem + sqr;
 
-        int sum=rem+sqr;
-
-        if (sum==n)
-            printf("Given number is Kaprekar");
-        else
-            printf("Given number is Kaprekar");
+    if (sum == n)
+        printf("Given number is Kaprekar");
+    else
+        printf("Given number is Kaprekar");
 }
