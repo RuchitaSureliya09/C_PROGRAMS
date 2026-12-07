@@ -10,8 +10,8 @@ void main()
 {
     int n;
     printf("Enter any number : ");
-    scanf("%d",&n);
-    
+    scanf("%d", &n);
+
     int sqr = n * n;
     int temp = n;
     int count = 0, i = 1;
@@ -22,17 +22,18 @@ void main()
         temp /= 10;
     }
 
-    int rem = 0;
-    while (i >= count)
+    int rem = 0, place = 1;
+    while (i <= count)
     {
-        rem = sqr % 10;
+        rem = (sqr % 10) * place + rem;
+        place *= 10;
         sqr /= 10;
         i++;
     }
 
     int sum = rem + sqr;
 
-    if (sum == n)
+    if (sum == n && rem > 0)
         printf("Given number is Kaprekar");
     else
         printf("Given number is Kaprekar");
