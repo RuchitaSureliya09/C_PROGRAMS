@@ -14,13 +14,13 @@ void main()
     sqr = n * n;
     temp = n;
 
-    while(temp > 0)
+    while (temp > 0)
     {
         digit = digit * 10;
         temp = temp / 10;
     }
 
-    if(sqr % digit == n)
+    if (sqr % digit == n)
         printf("Given number is Automorphic");
     else
         printf("Given number is not Automorphic");
