@@ -11,7 +11,7 @@ void main()
 
     for (int i = 0; i < size; i++)
     {
-        printf("Enter element[%d] : ",i);
+        printf("Enter element[%d] : ", i);
         scanf("%d", &arr[i]);
 
         if (arr[i] % 2 == 0)
